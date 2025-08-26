@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minecraft</title>
+
+    <style>
+      body {
+        background: #0f57a4;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial,
+          sans-serif;
+      }
+
+      .game-card {
+        width: 640px;
+        border-radius: 14px;
+        overflow: hidden;
+        background: #fff;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+        margin: 24px;
+      }
+
+      .game-card__image {
+        display: block;
+        width: 100%;
+        height: 360px;
+        object-fit: cover;
+      }
+
+      .game-card__body {
+        padding: 20px 24px 24px;
+      }
+      .game-card__title {
+        margin: 0 0 10px;
+        font-size: 32px;
+        line-height: 1.2;
+      }
+      .game-card__text {
+        margin: 0 0 16px;
+        color: #555;
+        font-size: 18px;
+      }
+
+      .game-card__btn {
+        display: inline-block;
+        padding: 12px 20px;
+        background: #67c25e;
+        border-radius: 6px;
+        text-decoration: none;
+        font-weight: 700;
+        color: #fff;
+      }
+      .game-card__btn:focus-visible {
+        outline: 3px solid #113;
+        outline-offset: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <article class="game-card">
+      <img
+        class="game-card__image"
+        src="https://upload.wikimedia.org/wikipedia/ru/f/f4/Minecraft_Cover_Art.png"
+        alt="Скріншот гри Minecraft з персонажами на галявині"
+      />
+
+      <div class="game-card__body">
+        <h2 class="game-card__title">Minecraft</h2>
+        <p class="game-card__text">Minecraft — моя улюблена гра!</p>
+
+        <a
+          class="game-card__btn"
+          href="#"
+          aria-label="Перейти до гри Minecraft"
+        >
+          ПЕРЕЙТИ ДО ГРИ
+        </a>
+      </div>
+    </article>
+  </body>
+</html>
